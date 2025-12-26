@@ -1,0 +1,116 @@
+
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Image and Text Display</title>
+        <style>
+            body {
+                margin: 0;
+                padding: 0;
+                display: flex;
+                height: 100vh;
+            }
+            #left-panel {
+                width: 40%;
+                background-color: #f0f0f0;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                position: relative;
+            }
+            #right-panel {
+                width: 60%;
+                background-color: #ffffff;
+                padding: 20px;
+                overflow-y: auto;
+                font-family: Arial, sans-serif;
+                font-size: 10px;  /* Font size set to 10px for text */
+            }
+            img {
+                max-width: 100%;
+                height: auto;
+                transition: transform 0.25s ease;  /* Smooth transition for zoom */
+            }
+            pre {
+                white-space: pre-wrap;
+                word-wrap: break-word;
+                font-size: 10px;
+                color: #333;
+            }
+            .zoomIn-btn {
+                position: absolute;
+                top: 10px;
+                left: 10px;
+                padding: 10px;
+                background-color: rgba(0, 0, 0, 0.5);
+                color: white;
+                border: none;
+                font-size: 14px;
+                cursor: pointer;
+                border-radius: 5px;
+            }
+            .zoomOut-btn {
+                position: absolute;
+                top: 10px;
+                left: 100px;
+                padding: 10px;
+                background-color: rgba(0, 0, 0, 0.5);
+                color: white;
+                border: none;
+                font-size: 14px;
+                cursor: pointer;
+                border-radius: 5px;
+            }
+        </style>
+    </head>
+    <body>
+        <div id="left-panel">
+            <button class="zoomIn-btn" onclick="zoomImage(1.2)">Zoom In</button>
+            <button class="zoomOut-btn" onclick="zoomImage(0.8)">Zoom Out</button>
+            <img id="zoomable-image" src="fastq_AIRR_example/fastq/merge/18MUT06_GAUM_S4/mutations_analysis_nt/evolutionary_network.png" alt="Image">
+        </div>
+        <div id="right-panel">
+            <pre>
+clusters alphanumerical order: 
+
+QVQLQESGPGLVKPSETLSLTCTVSGGSISSYYWSWIRQPPGKGLEWIGYIYYSGSTNYNPSLKSRVTISVDTSKNQFSLKLSSVTAADTAVYYCARTYESYYYYMDVWGKGTTVTVSS : germline
+............N.........S...D.F...S................N........C....N......I.........S.T....S.........A...-................. : cluster1
+............N.........S...D.F....................N....................I.........R................A...-................. : cluster2
+............N.........S...D.F....................N....................I.........R................A...-...............P. : cluster3
+............N.........S...D.F....................N....................I.........R................A...-...............P. : cluster4
+............N.........S...D.F....................N....................I.........R................A...-................. : cluster5
+............N.........S...D.F....................N....................I.........R................A...-................. : cluster6
+............N.........S...D.F....................N....................I.........R................A...-................Q : cluster7
+............N.........S...D.F....................N....................I.........R................A...-................- : cluster8
+............N.........S...D.F...C................N....................I.........R..........M.....A...-................R : cluster9
+............N.........S...D.F...C................N....................I.........R..........M.....A...-............-.... : cluster10
+............N.........S...D.F...C................N....................I.........R..........M.....A...-................. : cluster11
+............N.........S...D.F...C................N....................I.........R..........M.....A...-................. : cluster12
+.....................................................................................................-................. : cluster13
+............N.........S...D.F....................N....................I.........R................A...-................. : cluster14
+
+
+clusters paths from closest to germline to the one of main clonotype: 
+
+QVQLQESGPGLVKPSETLSLTCTVSGGSISSYYWSWIRQPPGKGLEWIGYIYYSGSTNYNPSLKSRVTISVDTSKNQFSLKLSSVTAADTAVYYCARTYESYYYYMDVWGKGTTVTVSS : germline
+............N.........S...D.F....................N..............................R........................................ : cluster0 -
+.....................................................................................................-................. : cluster13
+............N.........S...D.F....................N....................I.........R................A...-................. : cluster14
+............N.........S...D.F...C................N....................I.........R..........M.....A...-................. : cluster12
+</pre>
+        </div>
+
+        <script>
+            let currentZoom = 1;
+
+            function zoomImage(factor) {
+                currentZoom *= factor;  // Adjust the zoom factor
+                const image = document.getElementById('zoomable-image');
+                image.style.transform = 'scale(' + currentZoom + ')';  // Apply zoom effect
+            }
+        </script>
+    </body>
+    </html>
+    

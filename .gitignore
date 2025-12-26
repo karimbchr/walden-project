@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+
+# archives / zip
+*.zip
+*.tar.gz
+*.tgz
+
+# gros fichiers d'alignement / MSA
+*.mfasta
+*.afa
+*.fa
+
+# FastQC (souvent lourd)
+fastqc_trimmed/
+fastqc_untrimmed/
+
+# ViCloD output (souvent volumineux)
+ViCloD_2reads/
+ViCloD_5reads/
+token_finish

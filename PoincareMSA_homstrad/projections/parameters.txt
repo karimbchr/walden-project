@@ -1,0 +1,7 @@
+knn: 5
+gamma: 2
+sigma: 1
+cospca: 0
+batchs: 4
+epochs: 400
+seed: 0

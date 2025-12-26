@@ -1,0 +1,208 @@
+steps for best path of length 5: 
+K1N T2S G3D I4F Y5S Y6N V7I K8S T10A > S8R V9M > R8S M9V > S5C S8R V9M 
+K12N T22S G26D I28F Y32S Y49N V70I K80S T97A > S80R V91M > R80S M91V > S32C S80R V91M 
+
+steps for best path of length 4: 
+K1N T2S G3D I4F Y5S Y6N V7I K8S T10A > S8R V9M > S5C 
+K12N T22S G26D I28F Y32S Y49N V70I K80S T97A > S80R V91M > S32C 
+
+steps for best path of length 3: 
+K1N T2S G3D I4F Y5S Y6N V7I K8S T10A > S5C S8R V9M 
+K12N T22S G26D I28F Y32S Y49N V70I K80S T97A > S32C S80R V91M 
+
+
+best paths: 
+path	weights	weights2	weights3	length	avg_transitions	nb_local_minima2	w2_always_decreasing	w3_always_increasing	sequences	consistent_positions	mutations_analysis	steps_nb_reads	steps_total_nb_reads
+['germline', '00006_cl555_6', '00007_cl500_7', '00139_cl4_139', '22139_cl1_25304']	[np.float64(0.9), np.float64(0.7), 0, 0]	[np.float64(0.0), 0, 0]	[np.float64(1.0), np.float64(0.7), np.float64(0.7)]	5	0.4	1	False	False	KTGIYYVKVT, NSDFSNISVA, NSDFSNIRMA, NSDFSNISVA, NSDFCNIRMA	9	[0, 0]	152	152
+['germline', '00139_cl4_139', '00007_cl500_7', '00006_cl555_6', '22139_cl1_25304']	[np.float64(0.9), np.float64(0.7), 0, 0]	[np.float64(0.0), 0, 0]	[np.float64(1.0), np.float64(0.7), np.float64(0.7)]	5	0.4	1	False	False	KTGIYYVKVT, NSDFSNISVA, NSDFSNIRMA, NSDFSNISVA, NSDFCNIRMA	9	[0, 0]	152	152
+['germline', '00139_cl4_139', '00007_cl500_7', '22139_cl1_25304']	[np.float64(0.9), np.float64(0.7), 0]	[np.float64(0.0), 0]	[np.float64(1.0), np.float64(0.7)]	4	0.5333333333333333	1	False	False	KTGIYYVKVT, NSDFSNISVA, NSDFSNIRMA, NSDFCNIRMA	10	[1, 1]	146	146
+['germline', '00139_cl4_139', '22139_cl1_25304']	[np.float64(0.9), np.float64(0.7)]	[np.float64(0.0)]	[np.float64(1.0)]	3	0.8	1	True	True	KTGIYYVKVT, NSDFSNISVA, NSDFCNIRMA	10	[1, 1]	139	139
+
+amino acids changes in best path: 
+
+QVQLQESGPGLVKPSETLSLTCTVSGGSISSYYWSWIRQPPGKGLEWIGYIYYSGSTNYNPSLKSRVTISVDTSKNQFSLKLSSVTAADTAVYYCARTYES--YYYYMDVWGKGTTVTVSS : germline
+............N.........S...D.F...S................N........c....n......I.........S.t....s.........A....................... : 00139_cl4_139
+............N.........S...D.F...S................N........c....n......I.........R..........M.....A....................... : 00007_cl500_7
+............N.........S...D.F...C................N....................I.........R..........M.....A....Y.................. : 22139_cl1_25304
+steps for best path of length 5: 
+K1N T2S G3D I4F Y5S Y6N V7I K8S T10A > S8R V9M > R8S M9V > S5C S8R V9M 
+K12N T22S G26D I28F Y32S Y49N V70I K80S T97A > S80R V91M > R80S M91V > S32C S80R V91M 
+
+steps for best path of length 4: 
+K1N T2S G3D I4F Y5S Y6N V7I K8S T10A > S8R V9M > S5C 
+K12N T22S G26D I28F Y32S Y49N V70I K80S T97A > S80R V91M > S32C 
+
+steps for best path of length 3: 
+K1N T2S G3D I4F Y5S Y6N V7I K8S T10A > S5C S8R V9M 
+K12N T22S G26D I28F Y32S Y49N V70I K80S T97A > S32C S80R V91M 
+
+
+best paths: 
+path	weights	weights2	weights3	length	avg_transitions	nb_local_minima2	w2_always_decreasing	w3_always_increasing	sequences	consistent_positions	mutations_analysis	steps_nb_reads	steps_total_nb_reads
+['germline', '00006_cl555_6', '00007_cl500_7', '00139_cl4_139', '22139_cl1_25304']	[np.float64(0.9), np.float64(0.7), 0, 0]	[np.float64(0.0), 0, 0]	[np.float64(1.0), np.float64(0.7), np.float64(0.7)]	5	0.4	1	False	False	KTGIYYVKVT, NSDFSNISVA, NSDFSNIRMA, NSDFSNISVA, NSDFCNIRMA	9	[0, 0]	152	152
+['germline', '00139_cl4_139', '00007_cl500_7', '00006_cl555_6', '22139_cl1_25304']	[np.float64(0.9), np.float64(0.7), 0, 0]	[np.float64(0.0), 0, 0]	[np.float64(1.0), np.float64(0.7), np.float64(0.7)]	5	0.4	1	False	False	KTGIYYVKVT, NSDFSNISVA, NSDFSNIRMA, NSDFSNISVA, NSDFCNIRMA	9	[0, 0]	152	152
+['germline', '00139_cl4_139', '00007_cl500_7', '22139_cl1_25304']	[np.float64(0.9), np.float64(0.7), 0]	[np.float64(0.0), 0]	[np.float64(1.0), np.float64(0.7)]	4	0.5333333333333333	1	False	False	KTGIYYVKVT, NSDFSNISVA, NSDFSNIRMA, NSDFCNIRMA	10	[1, 1]	146	146
+['germline', '00139_cl4_139', '22139_cl1_25304']	[np.float64(0.9), np.float64(0.7)]	[np.float64(0.0)]	[np.float64(1.0)]	3	0.8	1	True	True	KTGIYYVKVT, NSDFSNISVA, NSDFCNIRMA	10	[1, 1]	139	139
+
+amino acids changes in best path: 
+
+QVQLQESGPGLVKPSETLSLTCTVSGGSISSYYWSWIRQPPGKGLEWIGYIYYSGSTNYNPSLKSRVTISVDTSKNQFSLKLSSVTAADTAVYYCARTYES--YYYYMDVWGKGTTVTVSS : germline
+............N.........S...D.F...S................N........c....n......I.........S.t....s.........A....................... : 00139_cl4_139
+............N.........S...D.F...S................N........c....n......I.........R..........M.....A....................... : 00007_cl500_7
+............N.........S...D.F...C................N....................I.........R..........M.....A....Y.................. : 22139_cl1_25304
+steps for best path of length 5: 
+K1N T2S G3D I4F Y5S Y6N V7I K8S T10A > S8R V9M > R8S M9V > S5C S8R V9M 
+K12N T22S G26D I28F Y32S Y49N V70I K80S T97A > S80R V91M > R80S M91V > S32C S80R V91M 
+
+steps for best path of length 4: 
+K1N T2S G3D I4F Y5S Y6N V7I K8S T10A > S8R V9M > S5C 
+K12N T22S G26D I28F Y32S Y49N V70I K80S T97A > S80R V91M > S32C 
+
+steps for best path of length 3: 
+K1N T2S G3D I4F Y5S Y6N V7I K8S T10A > S5C S8R V9M 
+K12N T22S G26D I28F Y32S Y49N V70I K80S T97A > S32C S80R V91M 
+
+
+best paths: 
+path	weights	weights2	weights3	length	avg_transitions	nb_local_minima2	w2_always_decreasing	w3_always_increasing	sequences	consistent_positions	mutations_analysis	steps_nb_reads	steps_total_nb_reads
+['germline', '00006_cl555_6', '00007_cl500_7', '00139_cl4_139', '22139_cl1_25304']	[np.float64(0.9), np.float64(0.7), 0, 0]	[np.float64(0.0), 0, 0]	[np.float64(1.0), np.float64(0.7), np.float64(0.7)]	5	0.4	1	False	False	KTGIYYVKVT, NSDFSNISVA, NSDFSNIRMA, NSDFSNISVA, NSDFCNIRMA	9	[0, 0]	152	152
+['germline', '00139_cl4_139', '00007_cl500_7', '00006_cl555_6', '22139_cl1_25304']	[np.float64(0.9), np.float64(0.7), 0, 0]	[np.float64(0.0), 0, 0]	[np.float64(1.0), np.float64(0.7), np.float64(0.7)]	5	0.4	1	False	False	KTGIYYVKVT, NSDFSNISVA, NSDFSNIRMA, NSDFSNISVA, NSDFCNIRMA	9	[0, 0]	152	152
+['germline', '00139_cl4_139', '00007_cl500_7', '22139_cl1_25304']	[np.float64(0.9), np.float64(0.7), 0]	[np.float64(0.0), 0]	[np.float64(1.0), np.float64(0.7)]	4	0.5333333333333333	1	False	False	KTGIYYVKVT, NSDFSNISVA, NSDFSNIRMA, NSDFCNIRMA	10	[1, 1]	146	146
+['germline', '00139_cl4_139', '22139_cl1_25304']	[np.float64(0.9), np.float64(0.7)]	[np.float64(0.0)]	[np.float64(1.0)]	3	0.8	1	True	True	KTGIYYVKVT, NSDFSNISVA, NSDFCNIRMA	10	[1, 1]	139	139
+
+amino acids changes in best path: 
+
+QVQLQESGPGLVKPSETLSLTCTVSGGSISSYYWSWIRQPPGKGLEWIGYIYYSGSTNYNPSLKSRVTISVDTSKNQFSLKLSSVTAADTAVYYCARTYES--YYYYMDVWGKGTTVTVSS : germline
+............N.........S...D.F...S................N........c....n......I.........S.t....s.........A....................... : 00139_cl4_139
+............N.........S...D.F...S................N........c....n......I.........R..........M.....A....................... : 00007_cl500_7
+............N.........S...D.F...C................N....................I.........R..........M.....A....Y.................. : 22139_cl1_25304
+steps for best path of length 5: 
+K1N T2S G3D I4F Y5S Y6N V7I K8S T10A > S8R V9M > R8S M9V > S5C S8R V9M 
+K12N T22S G26D I28F Y32S Y49N V70I K80S T97A > S80R V91M > R80S M91V > S32C S80R V91M 
+
+steps for best path of length 4: 
+K1N T2S G3D I4F Y5S Y6N V7I K8S T10A > S8R V9M > S5C 
+K12N T22S G26D I28F Y32S Y49N V70I K80S T97A > S80R V91M > S32C 
+
+steps for best path of length 3: 
+K1N T2S G3D I4F Y5S Y6N V7I K8S T10A > S5C S8R V9M 
+K12N T22S G26D I28F Y32S Y49N V70I K80S T97A > S32C S80R V91M 
+
+
+best paths: 
+path	weights	weights2	weights3	length	avg_transitions	nb_local_minima2	w2_always_decreasing	w3_always_increasing	sequences	consistent_positions	mutations_analysis	steps_nb_reads	steps_total_nb_reads
+['germline', '00006_cl555_6', '00007_cl500_7', '00139_cl4_139', '22139_cl1_25304']	[np.float64(0.9), np.float64(0.7), 0, 0]	[np.float64(0.0), 0, 0]	[np.float64(1.0), np.float64(0.7), np.float64(0.7)]	5	0.4	1	False	False	KTGIYYVKVT, NSDFSNISVA, NSDFSNIRMA, NSDFSNISVA, NSDFCNIRMA	9	[0, 0]	152	152
+['germline', '00139_cl4_139', '00007_cl500_7', '00006_cl555_6', '22139_cl1_25304']	[np.float64(0.9), np.float64(0.7), 0, 0]	[np.float64(0.0), 0, 0]	[np.float64(1.0), np.float64(0.7), np.float64(0.7)]	5	0.4	1	False	False	KTGIYYVKVT, NSDFSNISVA, NSDFSNIRMA, NSDFSNISVA, NSDFCNIRMA	9	[0, 0]	152	152
+['germline', '00139_cl4_139', '00007_cl500_7', '22139_cl1_25304']	[np.float64(0.9), np.float64(0.7), 0]	[np.float64(0.0), 0]	[np.float64(1.0), np.float64(0.7)]	4	0.5333333333333333	1	False	False	KTGIYYVKVT, NSDFSNISVA, NSDFSNIRMA, NSDFCNIRMA	10	[1, 1]	146	146
+['germline', '00139_cl4_139', '22139_cl1_25304']	[np.float64(0.9), np.float64(0.7)]	[np.float64(0.0)]	[np.float64(1.0)]	3	0.8	1	True	True	KTGIYYVKVT, NSDFSNISVA, NSDFCNIRMA	10	[1, 1]	139	139
+
+amino acids changes in best path: 
+
+QVQLQESGPGLVKPSETLSLTCTVSGGSISSYYWSWIRQPPGKGLEWIGYIYYSGSTNYNPSLKSRVTISVDTSKNQFSLKLSSVTAADTAVYYCARTYES--YYYYMDVWGKGTTVTVSS : germline
+............N.........S...D.F...S................N........c....n......I.........S.t....s.........A....................... : 00139_cl4_139
+............N.........S...D.F...S................N........c....n......I.........R..........M.....A....................... : 00007_cl500_7
+............N.........S...D.F...C................N....................I.........R..........M.....A....Y.................. : 22139_cl1_25304
+steps for best path of length 5: 
+K1N T2S G3D I4F Y5S Y6N V7I K8S T10A > S8R V9M > R8S M9V > S5C S8R V9M 
+K12N T22S G26D I28F Y32S Y49N V70I K80S T97A > S80R V91M > R80S M91V > S32C S80R V91M 
+
+steps for best path of length 4: 
+K1N T2S G3D I4F Y5S Y6N V7I K8S T10A > S8R V9M > S5C 
+K12N T22S G26D I28F Y32S Y49N V70I K80S T97A > S80R V91M > S32C 
+
+steps for best path of length 3: 
+K1N T2S G3D I4F Y5S Y6N V7I K8S T10A > S5C S8R V9M 
+K12N T22S G26D I28F Y32S Y49N V70I K80S T97A > S32C S80R V91M 
+
+
+best paths: 
+path	weights	weights2	weights3	length	avg_transitions	nb_local_minima2	w2_always_decreasing	w3_always_increasing	sequences	consistent_positions	mutations_analysis	steps_nb_reads	steps_total_nb_reads
+['germline', '00006_cl555_6', '00007_cl500_7', '00139_cl4_139', '22139_cl1_25304']	[np.float64(0.9), np.float64(0.7), 0, 0]	[np.float64(0.0), 0, 0]	[np.float64(1.0), np.float64(0.7), np.float64(0.7)]	5	0.4	1	False	False	KTGIYYVKVT, NSDFSNISVA, NSDFSNIRMA, NSDFSNISVA, NSDFCNIRMA	9	[0, 0]	152	152
+['germline', '00139_cl4_139', '00007_cl500_7', '00006_cl555_6', '22139_cl1_25304']	[np.float64(0.9), np.float64(0.7), 0, 0]	[np.float64(0.0), 0, 0]	[np.float64(1.0), np.float64(0.7), np.float64(0.7)]	5	0.4	1	False	False	KTGIYYVKVT, NSDFSNISVA, NSDFSNIRMA, NSDFSNISVA, NSDFCNIRMA	9	[0, 0]	152	152
+['germline', '00139_cl4_139', '00007_cl500_7', '22139_cl1_25304']	[np.float64(0.9), np.float64(0.7), 0]	[np.float64(0.0), 0]	[np.float64(1.0), np.float64(0.7)]	4	0.5333333333333333	1	False	False	KTGIYYVKVT, NSDFSNISVA, NSDFSNIRMA, NSDFCNIRMA	10	[1, 1]	146	146
+['germline', '00139_cl4_139', '22139_cl1_25304']	[np.float64(0.9), np.float64(0.7)]	[np.float64(0.0)]	[np.float64(1.0)]	3	0.8	1	True	True	KTGIYYVKVT, NSDFSNISVA, NSDFCNIRMA	10	[1, 1]	139	139
+
+amino acids changes in best path: 
+
+QVQLQESGPGLVKPSETLSLTCTVSGGSISSYYWSWIRQPPGKGLEWIGYIYYSGSTNYNPSLKSRVTISVDTSKNQFSLKLSSVTAADTAVYYCARTYES--YYYYMDVWGKGTTVTVSS : germline
+............N.........S...D.F...S................N........c....n......I.........S.t....s.........A....................... : 00139_cl4_139
+............N.........S...D.F...S................N........c....n......I.........R..........M.....A....................... : 00007_cl500_7
+............N.........S...D.F...C................N....................I.........R..........M.....A....Y.................. : 22139_cl1_25304
+steps for best path of length 5: 
+K1N T2S G3D I4F Y5S Y6N V7I K8S T10A > S8R V9M > R8S M9V > S5C S8R V9M 
+K12N T22S G26D I28F Y32S Y49N V70I K80S T97A > S80R V91M > R80S M91V > S32C S80R V91M 
+
+steps for best path of length 4: 
+K1N T2S G3D I4F Y5S Y6N V7I K8S T10A > S8R V9M > S5C 
+K12N T22S G26D I28F Y32S Y49N V70I K80S T97A > S80R V91M > S32C 
+
+steps for best path of length 3: 
+K1N T2S G3D I4F Y5S Y6N V7I K8S T10A > S5C S8R V9M 
+K12N T22S G26D I28F Y32S Y49N V70I K80S T97A > S32C S80R V91M 
+
+
+best paths: 
+path	weights	weights2	weights3	length	avg_transitions	nb_local_minima2	w2_always_decreasing	w3_always_increasing	sequences	consistent_positions	mutations_analysis	steps_nb_reads	steps_total_nb_reads
+['germline', '00006_cl555_6', '00007_cl500_7', '00139_cl4_139', '22139_cl1_25304']	[np.float64(0.9), np.float64(0.7), 0, 0]	[np.float64(0.0), 0, 0]	[np.float64(1.0), np.float64(0.7), np.float64(0.7)]	5	0.4	1	False	False	KTGIYYVKVT, NSDFSNISVA, NSDFSNIRMA, NSDFSNISVA, NSDFCNIRMA	9	[0, 0]	152	152
+['germline', '00139_cl4_139', '00007_cl500_7', '00006_cl555_6', '22139_cl1_25304']	[np.float64(0.9), np.float64(0.7), 0, 0]	[np.float64(0.0), 0, 0]	[np.float64(1.0), np.float64(0.7), np.float64(0.7)]	5	0.4	1	False	False	KTGIYYVKVT, NSDFSNISVA, NSDFSNIRMA, NSDFSNISVA, NSDFCNIRMA	9	[0, 0]	152	152
+['germline', '00139_cl4_139', '00007_cl500_7', '22139_cl1_25304']	[np.float64(0.9), np.float64(0.7), 0]	[np.float64(0.0), 0]	[np.float64(1.0), np.float64(0.7)]	4	0.5333333333333333	1	False	False	KTGIYYVKVT, NSDFSNISVA, NSDFSNIRMA, NSDFCNIRMA	10	[1, 1]	146	146
+['germline', '00139_cl4_139', '22139_cl1_25304']	[np.float64(0.9), np.float64(0.7)]	[np.float64(0.0)]	[np.float64(1.0)]	3	0.8	1	True	True	KTGIYYVKVT, NSDFSNISVA, NSDFCNIRMA	10	[1, 1]	139	139
+
+amino acids changes in best path: 
+
+QVQLQESGPGLVKPSETLSLTCTVSGGSISSYYWSWIRQPPGKGLEWIGYIYYSGSTNYNPSLKSRVTISVDTSKNQFSLKLSSVTAADTAVYYCARTYES--YYYYMDVWGKGTTVTVSS : germline
+............N.........S...D.F...S................N........c....n......I.........S.t....s.........A....................... : 00139_cl4_139
+............N.........S...D.F...S................N........c....n......I.........R..........M.....A....................... : 00007_cl500_7
+............N.........S...D.F...C................N....................I.........R..........M.....A....Y.................. : 22139_cl1_25304
+steps for best path of length 5: 
+K1N T2S G3D I4F Y5S Y6N V7I K8S T10A > S8R V9M > R8S M9V > S5C S8R V9M 
+K12N T22S G26D I28F Y32S Y49N V70I K80S T97A > S80R V91M > R80S M91V > S32C S80R V91M 
+
+steps for best path of length 4: 
+K1N T2S G3D I4F Y5S Y6N V7I K8S T10A > S8R V9M > S5C 
+K12N T22S G26D I28F Y32S Y49N V70I K80S T97A > S80R V91M > S32C 
+
+steps for best path of length 3: 
+K1N T2S G3D I4F Y5S Y6N V7I K8S T10A > S5C S8R V9M 
+K12N T22S G26D I28F Y32S Y49N V70I K80S T97A > S32C S80R V91M 
+
+
+best paths: 
+path	weights	weights2	weights3	length	avg_transitions	nb_local_minima2	w2_always_decreasing	w3_always_increasing	sequences	consistent_positions	mutations_analysis	steps_nb_reads	steps_total_nb_reads
+['germline', '00006_cl555_6', '00007_cl500_7', '00139_cl4_139', '22139_cl1_25304']	[np.float64(0.9), np.float64(0.7), 0, 0]	[np.float64(0.0), 0, 0]	[np.float64(1.0), np.float64(0.7), np.float64(0.7)]	5	0.4	1	False	False	KTGIYYVKVT, NSDFSNISVA, NSDFSNIRMA, NSDFSNISVA, NSDFCNIRMA	9	[0, 0]	152	152
+['germline', '00139_cl4_139', '00007_cl500_7', '00006_cl555_6', '22139_cl1_25304']	[np.float64(0.9), np.float64(0.7), 0, 0]	[np.float64(0.0), 0, 0]	[np.float64(1.0), np.float64(0.7), np.float64(0.7)]	5	0.4	1	False	False	KTGIYYVKVT, NSDFSNISVA, NSDFSNIRMA, NSDFSNISVA, NSDFCNIRMA	9	[0, 0]	152	152
+['germline', '00139_cl4_139', '00007_cl500_7', '22139_cl1_25304']	[np.float64(0.9), np.float64(0.7), 0]	[np.float64(0.0), 0]	[np.float64(1.0), np.float64(0.7)]	4	0.5333333333333333	1	False	False	KTGIYYVKVT, NSDFSNISVA, NSDFSNIRMA, NSDFCNIRMA	10	[1, 1]	146	146
+['germline', '00139_cl4_139', '22139_cl1_25304']	[np.float64(0.9), np.float64(0.7)]	[np.float64(0.0)]	[np.float64(1.0)]	3	0.8	1	True	True	KTGIYYVKVT, NSDFSNISVA, NSDFCNIRMA	10	[1, 1]	139	139
+
+amino acids changes in best path: 
+
+QVQLQESGPGLVKPSETLSLTCTVSGGSISSYYWSWIRQPPGKGLEWIGYIYYSGSTNYNPSLKSRVTISVDTSKNQFSLKLSSVTAADTAVYYCARTYES--YYYYMDVWGKGTTVTVSS : germline
+............N.........S...D.F...S................N........c....n......I.........S.t....s.........A....................... : 00139_cl4_139
+............N.........S...D.F...S................N........c....n......I.........R..........M.....A....................... : 00007_cl500_7
+............N.........S...D.F...C................N....................I.........R..........M.....A....Y.................. : 22139_cl1_25304
+steps for best path of length 5: 
+K1N T2S G3D I4F Y5S Y6N V7I K8S T10A > S8R V9M > R8S M9V > S5C S8R V9M 
+K12N T22S G26D I28F Y32S Y49N V70I K80S T97A > S80R V91M > R80S M91V > S32C S80R V91M 
+
+steps for best path of length 4: 
+K1N T2S G3D I4F Y5S Y6N V7I K8S T10A > S8R V9M > S5C 
+K12N T22S G26D I28F Y32S Y49N V70I K80S T97A > S80R V91M > S32C 
+
+steps for best path of length 3: 
+K1N T2S G3D I4F Y5S Y6N V7I K8S T10A > S5C S8R V9M 
+K12N T22S G26D I28F Y32S Y49N V70I K80S T97A > S32C S80R V91M 
+
+
+best paths: 
+path	weights	weights2	weights3	length	avg_transitions	nb_local_minima2	w2_always_decreasing	w3_always_increasing	sequences	consistent_positions	mutations_analysis	steps_nb_reads	steps_total_nb_reads
+['germline', '00006_cl555_6', '00007_cl500_7', '00139_cl4_139', '22139_cl1_25304']	[np.float64(0.9), np.float64(0.7), 0, 0]	[np.float64(0.0), 0, 0]	[np.float64(1.0), np.float64(0.7), np.float64(0.7)]	5	0.4	1	False	False	KTGIYYVKVT, NSDFSNISVA, NSDFSNIRMA, NSDFSNISVA, NSDFCNIRMA	9	[0, 0]	152	152
+['germline', '00139_cl4_139', '00007_cl500_7', '00006_cl555_6', '22139_cl1_25304']	[np.float64(0.9), np.float64(0.7), 0, 0]	[np.float64(0.0), 0, 0]	[np.float64(1.0), np.float64(0.7), np.float64(0.7)]	5	0.4	1	False	False	KTGIYYVKVT, NSDFSNISVA, NSDFSNIRMA, NSDFSNISVA, NSDFCNIRMA	9	[0, 0]	152	152
+['germline', '00139_cl4_139', '00007_cl500_7', '22139_cl1_25304']	[np.float64(0.9), np.float64(0.7), 0]	[np.float64(0.0), 0]	[np.float64(1.0), np.float64(0.7)]	4	0.5333333333333333	1	False	False	KTGIYYVKVT, NSDFSNISVA, NSDFSNIRMA, NSDFCNIRMA	10	[1, 1]	146	146
+['germline', '00139_cl4_139', '22139_cl1_25304']	[np.float64(0.9), np.float64(0.7)]	[np.float64(0.0)]	[np.float64(1.0)]	3	0.8	1	True	True	KTGIYYVKVT, NSDFSNISVA, NSDFCNIRMA	10	[1, 1]	139	139
+
+amino acids changes in best path: 
+
+QVQLQESGPGLVKPSETLSLTCTVSGGSISSYYWSWIRQPPGKGLEWIGYIYYSGSTNYNPSLKSRVTISVDTSKNQFSLKLSSVTAADTAVYYCARTYES--YYYYMDVWGKGTTVTVSS : germline
+............N.........S...D.F...S................N........c....n......I.........S.t....s.........A....................... : 00139_cl4_139
+............N.........S...D.F...S................N........c....n......I.........R..........M.....A....................... : 00007_cl500_7
+............N.........S...D.F...C................N....................I.........R..........M.....A....Y.................. : 22139_cl1_25304

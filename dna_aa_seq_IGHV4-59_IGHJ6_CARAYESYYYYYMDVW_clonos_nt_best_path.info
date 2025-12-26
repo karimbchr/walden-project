@@ -1,0 +1,31 @@
+steps for best path of length 4: 
+G1C C2G G3A A4T A5C T6A G7A A8G A11G T12G A13G > G9A A10C > C5G 
+G38C C67G G79A A84T A97C T147A G210A A241G A291G T293G A338G > G273A A288C > C97G 
+
+steps for best path of length 3: 
+G1C C2G G3A A4T A5C T6A G7A A8G G9A A10C A11G T12G A13G > C5G 
+G38C C67G G79A A84T A97C T147A G210A A241G G273A A288C A291G T293G A338G > C97G 
+
+
+best paths: 
+path	weights	weights2	weights3	length	avg_transitions	nb_local_minima2	w2_always_decreasing	w3_always_increasing	sequences	consistent_positions	mutations_analysis	steps_nb_reads	steps_total_nb_reads
+['germline', '00139_cl4', '00007_cl500', '22139_cl1']	[np.float64(0.0), np.float64(1.0), 0]	[np.float64(0.0), 0]	[np.float64(1.0), 0]	4	0.3333333333333333	1	False	False	GCGAATGAGAATA, CGATCAAGGAGGG, CGATCAAGACGGG, CGATGAAGACGGG	13	[2, 2]	146	146
+['germline', '00007_cl500', '22139_cl1']	[np.float64(0.0), np.float64(1.0)]	[np.float64(0.0)]	[np.float64(1.0)]	3	0.5	1	True	True	GCGAATGAGAATA, CGATCAAGACGGG, CGATGAAGACGGG	13	[0, 0]	7	7
+
+nucleotide changes in best path: 
+
+CAGGTGCAGCTGCAGGAGTCGGGCCCAGGACTGGTGAAGCCTTCGGAGACCCTGTCCCTCACCTGCACTGTCTCTGGTGGCTCCATCAGTAGTTACTACTGGAGCTGGATCCGGCAGCCCC : germline
+......................................C............................G...........A....T............C....................... : 00139_cl4
+......................................C............................G...........A....T............C....................... : 00007_cl500
+......................................C............................G...........A....T............G....................... : 22139_cl1
+
+CAGGGAAGGGACTGGAGTGGATTGGGTATATCTATTACAGTGGGAGCACCAACTACAACCCCTCCCTCAAGAGTCGAGTCACCATATCAGTAGACACGTCCAAGAACCAGTTCTCCCTGAA : germline
+.........................aA...................t.......g...............t..................A..............................G : 00139_cl4
+.........................aA...................t.......g...............t..................A..............................G : 00007_cl500
+..........................A..............................................................A..............................G : 22139_cl1
+
+GCTGAGCTCTGTGACCGCTGCGGACACGGCCGTGTATTACTGTGCGAGAACTTACGAGTCC------TACTACTACTACATGGACGTCTGGGGCAAAGGGACCACGGTCA-CCGTCTCCTC : germline
+t....c.............t.............................G.G........-.....C.............................G........................ : 00139_cl4
+...............................A..............C..G.G........-.....C.............................G........................ : 00007_cl500
+...............................A..............C..G.G............TAC.............................G........................ : 22139_cl1
+

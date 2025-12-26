@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Plot with Alignments and Image</title>
+    <style>
+        body {
+            margin: 0;
+            display: flex;
+            height: 100vh;
+            overflow: hidden;
+            font-family: Arial, sans-serif;
+        }
+        .left {
+            flex: 0 0 800px;
+            border-right: 1px solid #ccc;
+        }
+        .right {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            padding: 10px;
+            background-color: #f9f9f9;
+            font-size: 9px;
+            height: 100vh;
+            box-sizing: border-box;
+        }
+        .text-section {
+            flex: 1;
+            overflow-y: auto;
+            white-space: pre-wrap;
+            border: 1px solid #ddd;
+            padding: 5px;
+            margin-bottom: 10px;
+            background: white;
+            font-size: 9px;
+            font-family: monospace;
+        }
+        .image-section {
+            flex: 2;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border: 1px solid #ddd;
+            background: white;
+        }
+        .image-section img {
+            max-width: 80%;
+            max-height: 80%;
+            height: auto;
+            width: auto;
+            object-fit: contain;
+        }
+        iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="left">
+        <iframe src="plot_fragment.html"></iframe>
+    </div>
+    <div class="right">
+        <pre class="text-section">
+clusters alphanumerical order: 
+
+QVQLQESGPGLVKPSETLSLTCTVSGGSISSYYWSWIRQPPGKGLEWIGYIYYSGSTNYNPSLKSRVTISVDTSKNQFSLKLSSVTAADTAVYYCARTYESYYYYMDVWGKGTTVTVSS : germline
+............N.........S...D.F...S................N........C....N......I.........S.T....S.........A...-................. : cluster1
+............N.........S...D.F....................N....................I.........R................A...-................. : cluster2
+............N.........S...D.F....................N....................I.........R................A...-...............P. : cluster3
+............N.........S...D.F....................N....................I.........R................A...-...............P. : cluster4
+............N.........S...D.F....................N....................I.........R................A...-................. : cluster5
+............N.........S...D.F....................N....................I.........R................A...-................. : cluster6
+............N.........S...D.F....................N....................I.........R................A...-................Q : cluster7
+............N.........S...D.F....................N....................I.........R................A...-................- : cluster8
+............N.........S...D.F...C................N....................I.........R..........M.....A...-................R : cluster9
+............N.........S...D.F...C................N....................I.........R..........M.....A...-............-.... : cluster10
+............N.........S...D.F...C................N....................I.........R..........M.....A...-................. : cluster11
+............N.........S...D.F...C................N....................I.........R..........M.....A...-................. : cluster12
+.....................................................................................................-................. : cluster13
+............N.........S...D.F....................N....................I.........R................A...-................. : cluster14
+
+
+clusters paths from closest to germline to the one of main clonotype: 
+
+QVQLQESGPGLVKPSETLSLTCTVSGGSISSYYWSWIRQPPGKGLEWIGYIYYSGSTNYNPSLKSRVTISVDTSKNQFSLKLSSVTAADTAVYYCARTYESYYYYMDVWGKGTTVTVSS : germline
+............N.........S...D.F....................N..............................R........................................ : cluster0 -
+.....................................................................................................-................. : cluster13
+............N.........S...D.F....................N....................I.........R................A...-................. : cluster14
+............N.........S...D.F...C................N....................I.........R..........M.....A...-................. : cluster12
+</pre>
+        <div class="image-section">
+            <img src="fastq_AIRR_example/fastq/merge/18MUT06_GAUM_S4/mutations_analysis/evolutionary_network.png" alt="Additional image" />
+        </div>
+    </div>
+</body>
+</html>
