@@ -19,3 +19,5 @@ fastqc_untrimmed/
 ViCloD_2reads/
 ViCloD_5reads/
 token_finish
+tmp.tsv
+*_reads_details.txt
